@@ -21,7 +21,7 @@ jobs:
 
     env:
       THIRDPARTY_ACT: https://github.com/EQAditu/AdvancedCombatTracker/releases/download/3.8.5.288/ACTv3.zip
-      THIRDPARTY_FFXIV_ACT_PLUGIN: https://raw.githubusercontent.com/ravahn/FFXIV_ACT_Plugin/master/Releases/FFXIV_ACT_Plugin_SDK_3.0.3.5.zip
+      THIRDPARTY_FFXIV_ACT_PLUGIN: https://github.com/TundraWork/FFXIV_ACT_Plugin_CN/raw/refs/heads/master/FFXIV_ACT_Plugin_SDK_3.0.2.7.zip
       SOLUTION_NAME: RouletteRecorder.sln
 
     steps:
